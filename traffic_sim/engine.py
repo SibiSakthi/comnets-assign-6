@@ -1,7 +1,7 @@
 import numpy as np
 from .vehicle import Vehicle
 
-DEST_COLORS = ['#e74c3c', '#3498db', '#2ecc71', '#f39c12', '#9b59b6', '#1abc9c', '#e67e22']
+DEST_COLORS = ['#00FFFF', '#FF00FF', '#FFFF00', '#00FF00', '#FF5500', '#9B59B6', '#FF1493']
 
 class SimulationEngine:
     def __init__(self, network, total_steps=150, dt=1.0,
